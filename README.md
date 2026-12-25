@@ -20,7 +20,7 @@ Experienced in designing and operating data platforms with a focus on system rel
   - Architected and operated a self-hosted data platform orchestrating 300+ DAGs across 10+ financial data sources, producing 20+ quantitative signals daily.
   - Built LLM-powered agent pipelines integrating retrieval and code generation to automate research workflows.
 
-- **[Ubuntu Member](https://launchpad.net/~ubuntumembers)** — *Ubuntu Community*  
+- **[Ubuntu Member](https://launchpad.net/~ubuntumembers)** — *Canonical*  
   *Jun 2024 – Present* · [Launchpad](https://launchpad.net/~choo121600)
 
 ## Community
