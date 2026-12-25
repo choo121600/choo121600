@@ -35,7 +35,7 @@ Experienced in designing and operating data platforms with a focus on system rel
 
 ## Awards & Certifications
 
-- **Open Source SW Industry Merit Commendation (President's Award)** — *NIPA (Dec 2026)*
+- **Open Source SW Industry Merit Commendation** — *NIPA (Dec 2026)*
 - **Astronomer Champions Program for Apache Airflow** — *Astronomer (Jan 2026)*
 - **Astronomer Certification DAG Authoring for Apache Airflow 3** — *Astronomer (Sep 2025)*
 - **4th Big Data Startup Competition — Grand Prize (Pre-startup Category)** — *KOGAS (Dec 2022)*
